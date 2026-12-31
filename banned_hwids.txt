@@ -1,4 +1,3 @@
 # SAHO HWID ban list
 # One 32-character HWID per line. Comments start with #.
 # Add an HWID below to ban that machine; remove it to allow the machine again.
-00000000000000000000000000000002 bot live UI test
