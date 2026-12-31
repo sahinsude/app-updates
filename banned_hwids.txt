@@ -1,0 +1,4 @@
+# SAHO HWID ban list
+# One 32-character HWID per line. Comments start with #.
+# Temporary live test entry (remove after verification):
+FD5977E0F6D29923484EA857D8932493
