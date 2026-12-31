@@ -2,4 +2,3 @@
 # One 32-character HWID per line. Comments start with #.
 # Add an HWID below to ban that machine; remove it to allow the machine again.
 FA2A3F65369635B985509E4BEC3075BB manual: unauthorized panel branding (DINO PREMIUM)
-98AF2A25DDD440E70ED55920DE236A1A
